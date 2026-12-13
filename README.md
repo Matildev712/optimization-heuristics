@@ -6,7 +6,7 @@ Two optimisation projects from the Heuristic Optimisation course (BSc in Data Sc
 
 > Group project (Beatriz Teixeira, Inês Reis, Leonor Neves and Matilde Valadas)
 >
-> **My contribution:** _to be added_
+> **My contribution:** wrote most of the code: constructive heuristic, Tabu Search and Genetic Algorithm.
 
 Selecting songs for four radio playlists to **maximise total popularity** while respecting duration limits (35 min), no repeated songs, and genre and audio-feature constraints (e.g. acoustic, live, valence) for each playlist.
 
